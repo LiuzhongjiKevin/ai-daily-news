@@ -6,7 +6,7 @@
         "month": "2026-11",
         "limit": 300000,
         "baseline": 100000,
-        "reserved": 140996,
+        "reserved": 142872,
         "reservations": {
           "44279335400": {
             "id": "bfd7499d7ce2474e9e3cca307db5cae6",
@@ -199,6 +199,14 @@
             "manifest_hash": "f53e65a34f5d25086d77e14b8d2afe5afadced22fd82463bc530ba65e097ba26",
             "characters": 1417,
             "created_at": "2026-11-28T04:19:38.505089+00:00"
+          },
+          "46219332279": {
+            "id": "20b09f687cdb4b2c9401a87786c641ac",
+            "run_id": "46219332279",
+            "run_attempt": "1",
+            "manifest_hash": "189bedd8419144739834c14705dc32f495267533535f4025ea6a1817f458a0b9",
+            "characters": 1876,
+            "created_at": "2026-11-29T03:14:23.471958+00:00"
           }
         }
       }
@@ -288,5 +296,11 @@
     "2026-11-27": "accepted-7a416d2e22b5be1b78ce7e1d2e5b6a7f24adc270023a9e6f67ba70508151286c",
     "2026-11-28": "accepted-50969f8c1052c63957a35e51d488cbb68c8035673b3bf8fed65a599770553696"
   },
-  "delivery_intents": {}
+  "delivery_intents": {
+    "2026-11-29": {
+      "attempt_id": "world-a1b395e818c54847b2e4e5110c5cef79",
+      "created_at": "2026-11-29T03:14:06.471144Z",
+      "status": "reserved"
+    }
+  }
 }
