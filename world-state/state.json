@@ -6,7 +6,7 @@
         "month": "2026-11",
         "limit": 300000,
         "baseline": 100000,
-        "reserved": 142872,
+        "reserved": 144533,
         "reservations": {
           "44279335400": {
             "id": "bfd7499d7ce2474e9e3cca307db5cae6",
@@ -207,6 +207,14 @@
             "manifest_hash": "189bedd8419144739834c14705dc32f495267533535f4025ea6a1817f458a0b9",
             "characters": 1876,
             "created_at": "2026-11-29T03:14:23.471958+00:00"
+          },
+          "46219778047": {
+            "id": "71b1f672886f4bb7a02b7217a4c865d2",
+            "run_id": "46219778047",
+            "run_attempt": "1",
+            "manifest_hash": "2172f863e4c24063a20e8ee5eca6618a60dc2ea732683995e4b6c8595412cf82",
+            "characters": 1661,
+            "created_at": "2026-11-29T03:20:06.275163+00:00"
           }
         }
       }
