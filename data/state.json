@@ -1,6 +1,6 @@
 {
   "translation_budget": null,
-  "last_success_at": "2026-12-01T19:15:09.573062+08:00",
+  "last_success_at": "2026-12-03T01:52:23.804583+08:00",
   "sent_dates": {
     "2026-09-09": "accepted-e80f75281486ec90cd8c6437b4b474f81cd6b1abf0a35009f04ae5834e450c4a",
     "2026-09-10": "accepted-fbe6be506552fe62ee3d8ade5f35d07820151cb6b4aef5821510506536703f7a",
@@ -85,13 +85,8 @@
     "2026-11-28": "accepted-a7e0bdd7194a398cf6d87c7c138b6b3977ccc6fb54b804db8692efe9b562ed51",
     "2026-11-29": "accepted-e09b8f13bae534562604a7ae3fb1120418a46f71c724b3820842cb84244c6fef",
     "2026-11-30": "accepted-9a54e907d7e84b08e439d3a25c8976532bc8dacec0196d971b42a1b84cbd95a4",
-    "2026-12-01": "accepted-bbf29a334686d1a2ffdc6a2a1e53b5f2a25fedaa94fb1dc2f0c16a410548ac55"
+    "2026-12-01": "accepted-bbf29a334686d1a2ffdc6a2a1e53b5f2a25fedaa94fb1dc2f0c16a410548ac55",
+    "2026-12-03": "accepted-5c2864b436884103903fd69d947e37caddb275c3d70a6bc5a6ee09fe01064d05"
   },
-  "delivery_intents": {
-    "2026-12-03": {
-      "attempt_id": "gh-46934865932-1",
-      "created_at": "2026-12-03T01:52:20.825396+08:00",
-      "status": "reserved"
-    }
-  }
+  "delivery_intents": {}
 }
