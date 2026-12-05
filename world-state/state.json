@@ -236,7 +236,7 @@
       }
     }
   },
-  "last_success_at": "2026-12-03T21:47:39.272087Z",
+  "last_success_at": "2026-12-05T03:49:08.789442Z",
   "sent_dates": {
     "2026-09-09": "accepted-b7f3f8407cf98b9c71172d1e3bb9d1012e1876420e7b82218eda5c3961e9bc7d",
     "2026-09-10": "accepted-cc9ce52ddea5c693c577970a6f0bd1dc97cd504e1a808b3ebacebbd572a7dab9",
@@ -323,13 +323,8 @@
     "2026-11-30": "accepted-803ceae4dfa3614d726d9d10ec8b36bb98e01d44f48293e5e627d5c822131f4d",
     "2026-12-01": "accepted-c655e487da504e2a7ea3012c95dec0fb1c7c740f0cae851faeab06c53363d8b5",
     "2026-12-03": "accepted-d0175796e4f1dd15d816f03add02ee6d787a48f9be36e0526537ec1958e22b35",
-    "2026-12-04": "accepted-6cadefe4e1f2cd31ed883c36cb7caa5c264ec8273b28ca4892b825b1e538027c"
+    "2026-12-04": "accepted-6cadefe4e1f2cd31ed883c36cb7caa5c264ec8273b28ca4892b825b1e538027c",
+    "2026-12-05": "accepted-81a3576cdba43dc2183958dd207b18754f541bf96e174558d6036b7c4d35a529"
   },
-  "delivery_intents": {
-    "2026-12-05": {
-      "attempt_id": "world-517978c973f547b3b02a4b9fb85fdb7f",
-      "created_at": "2026-12-05T03:48:47.296902Z",
-      "status": "reserved"
-    }
-  }
+  "delivery_intents": {}
 }
