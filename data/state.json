@@ -90,5 +90,11 @@
     "2026-12-04": "accepted-861e38d48b43c3a440a9a5bf66548cd0c66fccb91b870361cdf69e02ce235251",
     "2026-12-05": "accepted-f4c92a2cf462c2c97ff36316914a1d9d84e404e8da6b12ee2839ea1db447bf2b"
   },
-  "delivery_intents": {}
+  "delivery_intents": {
+    "2026-12-06": {
+      "attempt_id": "gh-47603689694-1",
+      "created_at": "2026-12-06T11:31:51.269027+08:00",
+      "status": "reserved"
+    }
+  }
 }
