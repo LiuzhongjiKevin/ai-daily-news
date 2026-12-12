@@ -332,5 +332,11 @@
     "2026-12-10": "accepted-55d5ad5d932d657b6ef31fe4bf71437be6783e30eb2f39d36b8cd6b24ab78774",
     "2026-12-11": "accepted-c775cdf9d2c2a6447a46f0b17d8f9f218ad9cb1de827b2d4c2068e314bcabcea"
   },
-  "delivery_intents": {}
+  "delivery_intents": {
+    "2026-12-12": {
+      "attempt_id": "world-888cfb097e50435187bb34e0fdc46e00",
+      "created_at": "2026-12-12T11:58:18.305306Z",
+      "status": "reserved"
+    }
+  }
 }
